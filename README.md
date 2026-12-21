@@ -88,7 +88,7 @@ Learning across sites despite site shift: shared channel sets, site-aware valida
 
 ## How this was made
 
-All of the work in this repository was done using Claude (Anthropic's AI assistant), working under my direction: code, analysis and documentation.
+I wrote the analysis code and ran the experiments. I used Claude (Anthropic's AI assistant) as a coding assistant throughout, for code review, debugging and documentation. Claude also prepared this repository for publication: it refactored the scripts, wrote the synthetic-data tests and drafted this README, which I checked against the original results.
 
 ## Acknowledgement
 
