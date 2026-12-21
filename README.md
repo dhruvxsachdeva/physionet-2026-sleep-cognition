@@ -86,9 +86,13 @@ python src/make_summary.py
 
 Learning across sites despite site shift: shared channel sets, site-aware validation with more sites, and features that are defined the same way at every site.
 
+## How this was made
+
+All of the work in this repository was done using Claude (Anthropic's AI assistant), working under my direction: code, analysis and documentation.
+
 ## Acknowledgement
 
-This was a course project at the University of Delhi, supervised by **Unmesh Shukla** (Assistant Professor, University of Delhi). The data comes from the PhysioNet/CinC Challenge 2026. It is used under the challenge's terms and is not redistributed here.
+This was a team course project at the University of Delhi, supervised by **Unmesh Shukla** (Assistant Professor, University of Delhi). The data comes from the PhysioNet/CinC Challenge 2026. It is used under the challenge's terms and is not redistributed here.
 
 Contact: sachdevadhruv023@ce.du.ac.in
 
