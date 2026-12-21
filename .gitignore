@@ -1,0 +1,16 @@
+# Patient data and everything derived from it: never commit
+data/
+training_set/
+results/runs/
+predictions.csv
+*.edf
+*.npy
+*.npz
+*.parquet
+# Python / editor
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+*.ipynb
+.DS_Store

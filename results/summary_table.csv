@@ -1,0 +1,5 @@
+experiment,description,auc_I0002,ci_I0002,auc_I0006,ci_I0006,auc_S0001,ci_S0001,weighted_auc,ci_weighted,delta_vs_E0,delta_ci95,beats_E0,note
+E0_baseline_repro,"RF(500) + nested top-50 RF-importance selection, site z-score, filters fit on training sites; raw channel columns.",0.525,"[0.327, 0.721]",0.537,"[0.425, 0.652]",0.522,"[0.471, 0.573]",0.524,"[0.479, 0.570]",,,,
+E2_common_support,"Canonical channel names (site aliases merged) + drop features >10% missing at the target site (label-free, transductive).",0.509,"[0.298, 0.705]",0.47,"[0.356, 0.580]",0.52,"[0.468, 0.571]",0.511,"[0.465, 0.557]",-0.013,"[-0.054, 0.026]",no,
+E5_harm_none,E2 pipeline with no site harmonisation (fully inductive).,0.585,"[0.392, 0.772]",0.49,"[0.381, 0.606]",0.511,"[0.460, 0.561]",0.512,"[0.465, 0.557]",-0.012,"[-0.056, 0.030]",no,
+E7_null_and_seeds,"E0 with labels permuted within training sites (20 perms, perm seed 777, model seed 0) and E0 with model seeds 1,2.",,,,,,,0.493,,,,,permutation null: mean 0.493 sd 0.023 95th pct 0.533 max 0.535; seed 1: weighted 0.545; seed 2: weighted 0.536

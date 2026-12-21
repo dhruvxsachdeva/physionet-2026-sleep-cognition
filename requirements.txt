@@ -1,0 +1,7 @@
+# Tested with Python 3.13 and the versions in brackets.
+numpy>=2.0           # (2.5.5)
+scipy>=1.11          # (1.18.1)
+pandas>=2.0          # (3.1.1)
+scikit-learn>=1.4    # (1.9.1)
+# optional, adds a LightGBM row to the leakage audit:
+# lightgbm>=4.0

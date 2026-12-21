@@ -1,0 +1,13 @@
+run,model,I0002,I0006,S0001,weighted
+"LEAKY selection, site z-score (filters on all patients)",RF,0.673,0.611,0.599,0.605
+"LEAKY selection, site z-score (filters on all patients)",ExtraTrees,0.691,0.622,0.627,0.63
+"LEAKY selection, site z-score (filters on all patients)",LogReg_L2,0.762,0.641,0.611,0.625
+"LEAKY selection, site z-score (filters on all patients)",Ensemble(rank-avg),0.73,0.637,0.623,0.632
+"CLEAN nested selection, site z-score (filters on all patients)",RF,0.599,0.505,0.544,0.541
+"CLEAN nested selection, site z-score (filters on all patients)",ExtraTrees,0.627,0.512,0.522,0.527
+"CLEAN nested selection, site z-score (filters on all patients)",LogReg_L2,0.636,0.51,0.515,0.521
+"CLEAN nested selection, site z-score (filters on all patients)",Ensemble(rank-avg),0.614,0.513,0.528,0.531
+"CLEAN nested selection, no harmonisation (filters on all patients)",RF,0.545,0.531,0.521,0.524
+"CLEAN nested selection, no harmonisation (filters on all patients)",ExtraTrees,0.63,0.472,0.511,0.512
+"CLEAN nested selection, no harmonisation (filters on all patients)",LogReg_L2,0.599,0.525,0.505,0.514
+"CLEAN nested selection, no harmonisation (filters on all patients)",Ensemble(rank-avg),0.599,0.524,0.514,0.521
