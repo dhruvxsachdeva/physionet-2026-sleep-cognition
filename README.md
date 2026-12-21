@@ -27,7 +27,7 @@ Weighted AUC = per-site AUC weighted by site size. In this table, the label-free
 | E5 same as E2, **no** harmonisation | 0.512 [0.465, 0.557] | 0.585 | 0.490 | 0.511 |
 
 How to read this:
-- E0 is above chance in 4 of the 20 permuted-label runs (permutation p ≈ 0.24).
+- In 4 of the 20 permuted-label runs, the null scored at least as high as E0 (p ≈ 0.24).
 - The seed-to-seed spread (about 0.02) is as large as any difference between pipelines.
 - **Site harmonisation has no measurable effect.** E2 and E5 differ by 0.001. An early run had suggested that a per-site z-score raised the AUC from about 0.49 to 0.55, but that did not reproduce under the fully nested protocol.
 
@@ -79,7 +79,7 @@ python src/make_summary.py
 
 - **Only three sites, one of them with 36 patients.** Per-site AUCs at I0002 have CIs about 0.4 wide.
 - **Reproducibility across machines:** the leakage-audit table above was re-run with the published code (scikit-learn 1.9, without LightGBM). The first audit, run on another machine, gave numbers that differed by up to 0.03. The leaky-versus-clean gap is the same in both runs.
-- **This is a null result for these features, not for sleep and cognition in general.** The features cannot detect impairment in a way that transfers across sites. Within-site checks (code not included) suggest some signal inside the largest site that does not carry over to the others. That points to site shift (different channels, montages and possibly label definitions) as the problem to solve next.
+- **This is a null result for these features, not for sleep and cognition in general.** The features cannot detect impairment in a way that transfers across sites. This repository does not test whether that is because the signal is absent or because it does not survive the differences between sites (channels, montages and possibly label definitions; see the data problems above).
 - Compute limits meant the model was not built on raw signals or epoch-level data.
 
 ## Future work
